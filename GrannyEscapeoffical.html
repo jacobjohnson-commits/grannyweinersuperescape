@@ -1058,7 +1058,7 @@ function buildMap(mode){
   granny3d=buildGranny(); granny3d.position.copy(grannyPos); scene.add(granny3d);
 
   // LIGHTING — very dark so flashlight is essential
-  scene.add(new THREE.AmbientLight(0x110810,2));
+  scene.add(new THREE.AmbientLight(0x110810,5));
   grannyLight3d=new THREE.PointLight(0xff0000,2.4,8); grannyLight3d.position.set(0,2,0); granny3d.add(grannyLight3d);
 
   // Flashlight — attached to camera, much stronger to compensate for dark rooms
